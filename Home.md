@@ -6,4 +6,4 @@ Please fill free posting bugs, comments, requests for enhancements or extensions
 ## ToDo
 
 * keep the previous user-entered limits
-* description of the axes variables accepting abbreviations and making no case-insensitive
+* description of the axes variables accepting abbreviations and making it case-insensitive
